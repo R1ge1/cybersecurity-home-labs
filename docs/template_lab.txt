@@ -1,0 +1,32 @@
+# Lab number: <Lab Title>
+
+**Category:** <VAPT / Forensics etc.>
+
+## 1. Objective
+One or two sentences on what the lab aims to demonstrate.
+
+## 2. Environment
+- OS / VMs used
+- Target
+- Network setup
+- Tools used
+
+## 3. Background
+Information on the components of this lab.
+
+## 4. Methodology
+1. Step-by-step summary of what you did
+2. Key commands (in code blocks)
+3. Screenshots (`/screenshots/`)
+
+## 5. Findings / Results
+What you observed, with evidence.
+
+## 6. Mitigation / Detection
+How to avoid and detect the findings.
+
+## 7. Challenges & What I Learned
+What you learned and how it applies to real-world security work.
+
+## 8. References
+Link to relevant tools used.
